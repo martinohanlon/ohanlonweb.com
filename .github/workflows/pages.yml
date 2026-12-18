@@ -5,6 +5,8 @@ on:
     branches: [main]
   schedule:
     # Refreshes _data/blog_posts.yml (and redeploys) weekly, even with no code push.
+    # NOTE: deploys are keyed on the commit SHA; redeploying an unchanged SHA
+    # appeared to succeed without updating the live site (seen Oct-Dec 2026).
     - cron: "17 6 * * 1"
   workflow_dispatch:
 
